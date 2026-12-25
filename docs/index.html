@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="I’m seeking funding to build and test Ritova Tutor. Try a short lesson and see my plan for an 18-month pilot in India.">
+<title>Ritova Tutor — Investor brief &amp; teaching demo</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="mark.svg">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#start">Skip to content</a>
+<header><nav aria-label="Presentation">
+<a class="brand" href="#start"><img width="39" height="39" alt="" src="mark.svg">Ritova Tutor</a>
+<details id="guide">
+<summary>Investor guide</summary>
+<div class="directory">
+<div><strong>Overview</strong>
+<a href="#brief">Investor brief</a><a href="#problem">Problem</a><a href="#promise">Product story</a>
+<a href="#lessons">Try the lessons</a><a href="#material">Document demo</a></div>
+<div><strong>Business</strong>
+<a href="#market">First market &amp; size</a><a href="#why">Competition</a><a href="#stage">Price &amp; traction</a>
+<a href="#acquisition">Acquisition plan</a><a href="#economics">Unit economics &amp; scale</a></div>
+<div><strong>Investment</strong>
+<a href="#ask">Funding &amp; next steps</a><a href="#costs">Budget &amp; runway</a><a href="#milestones">Pilot milestones</a>
+<a href="#team">Team &amp; governance</a><a href="#risks">Risks &amp; safeguards</a><a href="#evidence">Sources &amp; downloads</a></div>
+</div>
+</details>
+<div class="row tools">
+<button class="quiet" id="change" aria-controls="depth"><svg viewBox="0 0 24 24"><path d="M3 6h8m4 0h6M3 18h3m4 0h11M3 12h12m4 0h2"/><circle cx="13" cy="6" r="2"/><circle cx="8" cy="18" r="2"/><circle cx="17" cy="12" r="2"/></svg><span id="depthName">Headline</span><span class="sr"> · Change depth</span><svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg></button>
+<button id="present"><svg viewBox="0 0 24 24"><path d="M2 4h20M4 4v13h16V4M12 17v5m-5 0 5-4 5 4"/></svg><span>Present</span></button>
+<a href="#ask">Skip to the ask <span aria-hidden="true">↗</span></a>
+</div></nav>
+<div id="reason" role="status" hidden></div>
+</header>
+<main>
+<section id="start" data-notes="What’s your best guess? Take a moment to think it through.">
+<div class="opening">
+<div class="question">
+<div class="eyebrow"><span class="spark" aria-hidden="true">✳</span> A quick puzzle</div>
+<h1>Money grows <em>8%</em> a year. Roughly how long until it <em class="underline">doubles?</em></h1>
+<div id="choices" role="group" aria-label="Choose an answer">
+<button data-years="6"><b>A</b>6 years</button><button data-years="9"><b>B</b>9 years</button>
+<button data-years="12"><b>C</b>12 years</button><button data-years="16"><b>D</b>16 years</button>
+<button class="quiet" data-years="?">I don’t know yet <span>→</span></button>
+</div>
+<div id="worked" role="status" tabindex="-1" hidden><strong></strong>
+<p>The rule of 72: divide 72 by the yearly percentage.<br>72 ÷ 8 = 9 years, roughly.</p>
+<a href="#depth" class="primary">Continue <span>→</span></a></div>
+</div>
+<figure class="paper" aria-label="Illustrative. Not the product.">
+<div class="tape"></div>
+<svg viewBox="0 0 490 396" role="img" aria-label="One stack today, twice as much after how many years?">
+<defs>
+<pattern id="hatch" width="4" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(18)"><path d="M0 0v6" stroke="#1c6559" stroke-width="1.6"/></pattern>
+<g id="coin" stroke="#133d34" stroke-width="2.1" stroke-linejoin="round">
+<path fill="#b0dcc5" d="M-53 0v13C-52 36 54 35 53 12V0Z"/>
+<path fill="url(#hatch)" d="M-53 0v13C-52 36 54 35 53 12V0Z"/>
+<path stroke-width="1.3" d="M-45 9v10m6-8v11m7-9v11m9-10v11m9-10v11m9-10v12m10-12v12m9-12v10m10-11v10m9-13v11m8-13v10m6-13v10"/>
+<ellipse rx="53" ry="16" fill="#d0efdc"/>
+<ellipse rx="44" ry="12" stroke-width="1.1" fill="none"/>
+<path d="M-40 1q10-12 49-10M40 0q-8 9-30 9" stroke-width="1" fill="none"/>
+</g>
+<g id="pile"><use href="#coin"/><use href="#coin" x="2" y="-14"/><use href="#coin" x="-1" y="-28"/><use href="#coin" x="1" y="-42"/><use href="#coin" x="-2" y="-56"/></g>
+</defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M39 281q194 3 417-1M51 285l85 1m254-2 48-1" stroke="#214239" stroke-width="2"/>
+<path d="M91 156Q158 64 353 85m-21-18 25 18-26 17" stroke="#13745e" stroke-width="3.4"/>
+<path d="M90 160Q148 73 299 83" stroke="#13745e" stroke-width="1.1"/>
+<path d="M105 330q126 4 276-1m-276-5v13m276-14v12" stroke="#345348" stroke-width="1.8"/>
+<path d="M104 259h-42m316 1h-63" stroke="#356957" stroke-width="36" opacity=".09"/>
+</g>
+<g fill="url(#hatch)"><ellipse cx="101" cy="275" rx="72" ry="9"/><ellipse cx="360" cy="275" rx="78" ry="9"/></g>
+<use href="#pile" x="106" y="251"/><use href="#pile" x="376" y="251"/><use href="#pile" x="378" y="181"/>
+<g class="ink" text-anchor="middle">
+<text x="104" y="313">Today</text><text x="376" y="313">Double</text>
+<text x="211" y="63" transform="rotate(-12 211 63)">+8% a year</text>
+<text id="years" x="241" y="367">? years</text>
+</g>
+<path stroke="#17755a" d="M426 107l12-18m-4 28 19-7m-43-8 3-15M190 376q60-6 104-2" fill="none" stroke-width="2.8" stroke-linecap="round"/>
+</svg></figure>
+</div>
+<div class="openingFoot"><div><strong>Ritova Tutor</strong> · AI teaching that stays with you.
+<p>I’ve finished the research and design. I haven’t built the tutor or tested it with learners yet.</p></div>
+<div><span class="meta"><span class="tag">Hypothesis</span> Illustrative. Not the product.</span> <a href="#brief">Investor brief →</a></div></div>
+</section>
+<section id="brief" data-notes="I want to find out what learners can still do on their own a month later, and whether they’ll pay for that help.">
+<div class="eyebrow">Investor brief · 25 December 2026</div>
+<h2>Can a learner still solve it <em>without help?</em></h2>
+<p>I want to build an AI tutor that helps you learn a subject you choose or understand your own documents. My first focus is adults studying probability for India’s GATE computer science exam.</p>
+<p><span class="tag">Pre-build</span> I’ve finished the research and design. This is a scripted demo. I haven’t built Ritova Tutor or tested it with learners yet.</p>
+<div class="metrics">
+<a href="#costs"><small>Funding target</small><strong>₹5.184 crore</strong>18 months + 20% reserve →</a>
+<a href="#milestones"><small>Study target</small><strong>160 adults</strong>Independent comparison →</a>
+<a href="#economics"><small>Price to test</small><strong>₹999</strong>One 90-day pass →</a>
+</div>
+<p>Models and development currently cost about ₹20 lakh a month. I’ve budgeted another ₹4 lakh a month on average for the pilot and operations.</p>
+<p><strong>Will learners pay when good help is free?</strong> Even at ₹999, I’d need to reach more learners, lower costs or earn more per sale to cover development.</p>
+<div class="actions"><a class="primary" href="#ask">See my funding request</a><a href="#market">Explore the market</a><a href="#evidence">Check the sources</a></div>
+<p class="meta">₹1 lakh = ₹100,000. ₹1 crore = ₹10 million. Unless I cite a source, figures are estimates or targets.</p>
+</section>
+<section id="depth" data-notes="Would you prefer the short version or a closer look at the numbers?"><div class="eyebrow">Your visit</div><h2>How deep do you want to go?</h2><div class="options">
+<button data-depth="0">Headline<small>Key points, with details on request</small></button>
+<button data-depth="1">Investor detail<small>More context and all lesson choices</small></button>
+<button data-depth="2">Full diligence<small>Expand the assumptions and evidence</small></button></div></section>
+<section id="problem" data-notes="When did you last finish a course and still need help with the work?"><div class="eyebrow">The problem</div><h2>Could you still do it <em>next month?</em></h2><div class="receipt">Completed ✓</div><p>Imagine you’ve just followed a lesson on conditional probability. The mock exam phrases the question differently. Which number goes in the denominator?</p><p class="detail">You need help with one step. You don’t have time to replay the whole lecture.</p><p class="meta">This is an example, not an interview. I don’t yet know how often it happens or what learners would pay for help.</p></section>
+<section id="promise" data-notes="I want the lesson to end when you can do the work yourself."><div class="eyebrow">My goal</div><h2>A tutor that helps you <em>get it</em> and checks that it lasts.</h2><p>Bring a topic or your own documents. I want you to spend only as much time here as you need.</p>
+<p class="meta"><span class="tag">Hypothesis</span> Illustrative. Not the product.</p><div data-player="film">
+<div class="scenes">
+<svg viewBox="0 0 440 180" role="img" aria-label="Course completed. Could you still do it next month?"><rect x="104" y="47" width="232" height="86" rx="43"/><text x="220" y="100">Completed ✓</text></svg>
+<svg viewBox="0 0 440 180" role="img" aria-label="A learner writes an answer independently"><circle cx="151" cy="53" r="25"/><path d="M90 146q16-111 99-44l50 24-8 18-72-23M70 148h300m-138-13 35-65m-3 70h72m-54-12 13-15 16 8 25-32" fill="none"/></svg>
+<svg viewBox="0 0 440 180" role="img" aria-label="Research done. Building next."><text x="220" y="76">Research done.</text><text x="220" y="116">Building next.</text></svg>
+</div></div><p class="detail">You’ll be able to see, correct and export the information Ritova Tutor keeps about you.</p><p class="full">This demo lasts a few minutes. I need a pilot to find out what learners can still do a month later.</p></section>
+<section id="city" data-notes="How would you tackle this one?"><div class="eyebrow">A change of scene</div><h2>A city’s population doubles in 12 years. About what yearly growth is that?</h2><p class="meta"><span class="tag">Hypothesis</span> Illustrative. Not the product.</p><div id="rate"></div><div id="offer" role="status" hidden>You got both examples right. <a href="#material">Skip the next example?</a></div><p class="detail">Assume the rate stays the same each year.</p><p class="full">This is a rough estimate at a steady compound rate.</p></section>
+
+<section id="lessons" data-notes="Which lesson would you like to try?"><div class="eyebrow">Pick a lesson</div><h2>Learn something in about a minute.</h2><p class="meta"><span class="tag">Hypothesis</span> Illustrative. Not the product.</p><div id="lessonPick" class="row"><button data-open="heat">Celsius to Fahrenheit in your head</button><button data-open="mass">Weight and mass</button><button data-open="moon">Why the Moon has phases</button><button class="quiet" id="more">More lessons</button></div>
+<article id="heat" hidden><h3>Celsius to Fahrenheit in your head</h3>
+<div data-player="heat"><svg class="pad" viewBox="0 0 480 224" role="img" aria-label="Double Celsius, subtract a tenth of the result and add 32">
+<text x="240" y="44">20 °C</text><text x="240" y="94">20 × 2 = 40</text><text x="240" y="144">40 − 4 = 36</text><text x="240" y="194">36 + 32 = 68 °F</text></svg></div>
+<div id="last"></div><div id="convert" hidden></div></article>
+<article id="mass" hidden><h3>Weight and mass</h3>
+<div data-player="mass"><svg viewBox="0 0 480 272" role="img" aria-label="The same backpack, mass 6 kg. Its spring stretches much less on the Moon.">
+<defs><g id="bag"><rect x="-11" y="-11" width="22" height="23" rx="9" fill="none"/><rect x="-40" width="80" height="86" rx="21"/><path d="M-39 8q39 52 78 0M-27 41h54v33h-54z" fill="#fff"/><text y="65">6 kg</text></g></defs>
+<path d="M60 12h120m120 0h120M120 12v12l-10 10 20 12-20 12 20 12-20 12 20 12-10 8v10M360 12v3l-10 2 20 2-20 2 20 2-20 2 20 2-10 2v3" fill="none"/>
+<use href="#bag" x="120" y="123"/><use href="#bag" x="360" y="43"/><text x="120" y="250">Earth</text><text x="360" y="250">Moon</text></svg></div>
+<form id="sort"><h4>Taking a suitcase to the Moon</h4><label>Its mass<select required><option value="">Choose</option><option value="c">Changes on the Moon</option><option value="s">Stays the same</option></select></label><label>Its weight<select required><option value="">Choose</option><option value="c">Changes on the Moon</option><option value="s">Stays the same</option></select></label><label>The stretch of its spring scale<select required><option value="">Choose</option><option value="c">Changes on the Moon</option><option value="s">Stays the same</option></select></label><button class="primary">See answer</button></form><p role="status"></p></article>
+<article id="moon" hidden><h3>Why the Moon has phases</h3>
+<div data-player="moon">
+<svg id="orbit" viewBox="0 0 480 262" role="img" aria-label="Top view of Earth with sunlight from the right, and the Moon as seen from Earth">
+<circle cx="137" cy="122" r="91" fill="none" stroke-dasharray="4 5"/>
+<circle cx="137" cy="122" r="25"/><text x="137" y="171">Earth</text>
+<g id="satellite"><circle r="19" fill="#24312f"/><path d="M0-19a19 19 0 0 1 0 38Z" fill="#fff"/></g>
+<path d="M290 84h-42l9-8m-9 8 9 8m33 30h-42l9-8m-9 8 9 8m33 30h-42l9-8m-9 8 9 8" fill="none"/>
+<text x="279" y="54">Sunlight</text>
+<circle cx="394" cy="122" r="58" fill="#24312f"/><path id="lit" fill="#fff" stroke="none"/>
+<text x="394" y="128" id="cover" hidden>?</text><text x="394" y="213">Our view</text></svg>
+<label>Move the Moon <input type="range" min="0" max="360" step="5" value="0" id="angle"></label>
+<p id="phase" role="status"></p></div>
+<button id="predict">Predict a new view</button>
+<form id="prediction" hidden><label>What will you see at this position?<select required><option value="">Choose</option><option>Full moon</option><option>Half a bright disc</option><option>New moon</option></select></label><button class="primary">Reveal</button></form><p role="status"></p></article>
+<div id="finished" role="status"></div><a id="leave" href="#material">Try the document demo →</a><p class="detail">Each lesson includes the full text.</p><p class="full">These are scripted examples. The drawings are not to scale.</p></section>
+
+<section id="material" data-notes="Select a heading and try changing it."><div class="eyebrow">Your material</div><h2>Start with your own words.</h2><p class="meta"><span class="tag">Hypothesis</span> Illustrative. Not the product.</p><p id="undo" hidden>You skipped the example. <a href="#lessons">Bring it back</a></p>
+<div class="columns"><div><h3>How a flask keeps tea warm</h3>
+<p id="sample"><span>A vacuum flask has an inner bottle for the tea and an outer shell that you hold in your hand.</span> <span>Between the walls there is a gap with almost no air in it, so very little heat can travel across it through moving air.</span> <span>Heat can still cross the gap as invisible light, and a shiny surface reflects much of that light back towards the tea.</span> <span>The lid closes the opening where warm vapour would otherwise escape, taking heat with it.</span> Heat still makes its way out along the neck and through the lid. Your tea will eventually cool, even if you never open the flask.</p></div><div>
+<button class="primary" id="outline">See the outline</button><div id="items"></div><p id="updated" role="status"></p></div></div><p class="detail">Select an idea to see where it came from. This sample is scripted.</p><p class="full">There is no upload here. Your edits disappear when you reload.</p></section>
+<section id="market" data-notes="I know how many people sat the exam. I don’t yet know how many would pay for help.">
+<div class="eyebrow">First market · India</div>
+<h2>Why start with GATE?</h2>
+<p><span class="tag">Hypothesis</span> I’d start with adults studying independently in English for the Computer Science and Information Technology (CS) paper of India’s Graduate Aptitude Test in Engineering (GATE). They have a clear deadline and a published syllabus.</p>
+<div class="metrics">
+<div><small>IIT Roorkee · 2025</small><strong>170,825</strong>Sat the CS paper</div>
+<div><small>IIT Guwahati · 2026</small><strong>211,020</strong>Sat the CS paper out of 259,922 registered</div>
+<div><small>Derived · one year</small><strong>+23.5%</strong>Attendance, not sales growth</div>
+</div>
+<details><summary>How many learners might pay?</summary>
+<p><strong>Upper limit:</strong> if all 211,020 candidates bought one ₹999 pass, sales would total ₹21.08 crore. That’s a ceiling for one exam cycle, not actual spending.</p>
+<p><strong>My assumption:</strong> 20% are adults studying in English who want extra maths help and can pay. That’s 42,204 people, or ₹4.22 crore if everyone in that group bought a pass. At 10–30%, the range is ₹2.11–6.32 crore. I haven’t tested these percentages yet.</p>
+<p><strong>My first target:</strong> 300 sales, about 0.14% of 2026 candidates or 0.71% of the group I estimate could benefit.</p>
+</details>
+<p class="detail">Probability is on the syllabus. I can test one topic without replacing a whole course. The examples here aren’t exam questions.</p>
+<div class="actions"><a href="#acquisition">How I’d reach learners</a><a href="#evidence">IIT figures &amp; syllabus →</a></div>
+</section>
+<section id="why" data-notes="If learners get the same result for free, why would they switch?">
+<div class="eyebrow">Why now · Competition</div>
+<h2>Why pay when help is free?</h2>
+<p>Candidates can study with friends, use NPTEL’s GATE resources and mock tests or try ChatGPT’s free study mode. MADE EASY also sells a full test series.</p>
+<p><span class="tag">Hypothesis</span> I think some learners will pay for help with a specific difficulty. I care about whether they can solve a new problem later, not how long they stay. No streaks, rankings or automatic renewal.</p>
+<details><summary>What could be difficult to copy?</summary>
+<p>A larger provider could offer something similar. I’d need independent results across several groups, rights to good teaching material and partners who want to keep working with me. I haven’t established those advantages yet.</p>
+<p>I’d compare Ritova Tutor with how candidates normally study. If free tools work just as well and learners won’t pay, I’d stop selling directly to them.</p>
+</details>
+<a href="#evidence">Compare the alternatives →</a>
+</section>
+<section id="stage" data-notes="I’m proposing a one-off pass. I haven’t tested what people will pay yet.">
+<div class="eyebrow">Business model · Proposed pricing</div>
+<h2>One payment for 90 days.</h2>
+<p><span class="tag">Price to test</span> After a free sample, I’d offer 90 days of maths support in English for ₹999 including tax. The pass would cover probability and statistics, not a full exam course. No automatic renewal or rank guarantee.</p>
+<p><strong>Where I am today:</strong> I have research, a design and this demo. I have no learner results, customers, revenue, signed partners or waitlist to report.</p>
+<details><summary>Why ₹999, and how would I test it?</summary>
+<p>GATE 2026 cost ₹1,000 or ₹2,000 per paper at the regular rate. MADE EASY listed its GATE 2027 CS test series at ₹2,000 plus GST, discounted to ₹1,200 plus GST. Neither tells me what someone would pay for one topic.</p>
+<p>Separately from the main campaign, I’d compare orders and refunds at ₹699, ₹999 and ₹1,299 across similar groups. Each group would see the scope, limits and refund terms before buying.</p>
+</details>
+<details><summary>What happens after an exam?</summary>
+<p>I’m not counting on renewals or referrals, and I won’t sell learner data. Repeat purchases would be tracked separately. Expansion to other papers or colleges depends on consistent learning gains and sales that cover their direct costs.</p>
+</details>
+<div class="actions"><a href="#economics">See the operating model</a><a href="#evidence">Pricing sources →</a></div>
+</section>
+<section id="acquisition" data-notes="I’d start with five groups to see whether organisers are willing to share a sample.">
+<div class="eyebrow">Finding customers · Base case</div>
+<h2>How I’d reach the first 300 buyers.</h2>
+<p><span class="tag">Target</span> I’d ask college computing societies, alumni groups and exam communities to share a free sample. I’m not assuming partnerships, buying lists or paying for endorsements.</p>
+<ol class="steps">
+<li><strong>5,000 invitations</strong>Four groups a week for 10 weeks before exam season, with 125 eligible adults per group.</li>
+<li><strong>2,000 sample starts</strong>I’m assuming 40% try the sample. I’d track each group and count each person once.</li>
+<li><strong>300 orders</strong>If 15% of those who try the sample pay ₹999, that’s 6% of everyone invited and ₹299,700 billed before refunds.</li>
+</ol>
+<details><summary>How much would it cost to find each buyer?</summary>
+<p>I’ve allowed ₹30,000 for outreach, ₹40,000 for staff time (64 hours × ₹625) and ₹10 per sample start. That’s ₹90,000 ÷ 300 = ₹300 per first order, already in the pilot budget.</p>
+<p>My first test is with five groups. If I can’t reach half the intended audience, I’ll rethink the approach before spending more. I’ll track refusals, duplicates, costs, purchases and refunds by source. Study participants and subsidised trials don’t count as customers.</p>
+</details>
+<a href="#economics">Compare sales scenarios →</a>
+</section>
+<section id="economics" data-notes="In the downside case I lose money on every pass. Even the base campaign falls short of covering development.">
+<div class="eyebrow">Unit economics · Illustrative, not a forecast</div>
+<h2>What’s left from a pass?</h2>
+<label>Campaign scenario
+<select id="scenario"><option value="downside">Downside · ₹699</option><option value="base" selected>Base · ₹999</option><option value="upside">Upside · ₹1,299</option></select></label>
+<p id="funnel"></p>
+<div class="metrics" aria-live="polite" aria-atomic="true">
+<div><small>First orders</small><strong id="paid"></strong><span id="billed"></span></div>
+<div><small>Acquisition per order</small><strong id="cac"></strong><span id="campaign"></span></div>
+<div><small>Left per order</small><strong id="unit"></strong><span id="contribution"></span></div>
+</div>
+<dl class="ledger">
+<div><dt id="netLabel">Net sales per order</dt><dd id="net"></dd></div>
+<div><dt>Payment fee including GST</dt><dd id="fee"></dd></div>
+<div><dt>AI, delivery &amp; support</dt><dd id="service"></dd></div>
+<div><dt>Before acquisition</dt><dd id="margin"></dd></div>
+</dl>
+<p id="payback"></p>
+<details><summary>Cost assumptions &amp; calculation</summary>
+<p><strong>Net sales:</strong> price × (1 − refund rate) ÷ 1.18. I’m assuming 18% goods and services tax (GST), pending tax advice. Processing costs 2% plus GST on the fee, or 2.36% of the original price. I allow for that fee even on refunds and assume no tax credits.</p>
+<p><strong>AI use:</strong> I’ve assumed 600,000 input and 120,000 output tokens per pass. At US$1 and US$5 per million respectively and ₹110 per dollar, that’s ₹132. I’ve allowed ₹180 for AI and infrastructure, plus ₹60 for support. The downside case allows ₹300 plus ₹60. These are extra costs per learner, separate from development.</p>
+<p><strong>What’s left:</strong> net sales less processing, delivery and acquisition. Acquisition per order = (₹70,000 + ₹10 per sample start) ÷ orders. I use unrounded figures and assume one purchase per learner.</p>
+</details>
+<details><summary>How many sales would cover ongoing costs?</summary>
+<p><span class="tag">Illustration</span> Here’s what three seasons could look like at the same cost per order and conversion rate as the base case. This isn’t a forecast.</p>
+<dl class="ledger">
+<div><dt>Season 1 · 300 orders</dt><dd>₹2.41 lakh net sales<br>₹0.72 lakh left</dd></div>
+<div><dt>Season 2 · 3,000 orders</dt><dd>₹24.13 lakh net sales<br>₹7.22 lakh left</dd></div>
+<div><dt>Season 3 · 12,000 orders</dt><dd>₹96.51 lakh net sales<br>₹28.88 lakh left</dd></div>
+</dl>
+<p>After acquisition, 12,000 orders would cover only ₹2.41 lakh a month. Models, development and pilot staff would cost ₹22 lakh a month, or ₹2.64 crore a year. That leaves a ₹2.35 crore annual gap before study costs or new hires. At this volume I’d need separate outreach staff, included in acquisition costs.</p>
+<p>At 6% conversion, even 12,000 orders need 200,000 invitations. To break even I’d need 109,679 orders a year, more than twice my estimated audience of 42,204. One exam paper can test the idea, but I’d need a wider market or better margins to sustain it.</p>
+</details>
+<div class="actions"><a href="#evidence">Download all scenarios →</a><a href="#costs">See monthly costs</a></div>
+</section>
+<section id="return" data-notes="What’s your estimate in years?"><div class="eyebrow">One more example</div><h2>Inflation runs at 3%. Roughly when will prices have doubled?</h2><p class="meta"><span class="tag">Hypothesis</span> Illustrative. Not the product.</p><div id="prices"></div><p class="detail">Assume inflation stays at that rate.</p><p class="full">This is an example, not a forecast.</p></section>
+<section id="ask" data-notes="I’m seeking ₹5.184 crore for 18 months. I want to test two things: can learners solve new problems on their own, and will they pay for that help?">
+<div class="eyebrow">Funding target · 18 months</div>
+<h2>I’m seeking <em>₹5.184 crore</em> to build and test Ritova Tutor.</h2>
+<p>I’ve finished the research and design but haven’t built or tested the tutor yet. I plan to run an independent study with 160 adults and test whether learners will pay ₹999 for 90 days.</p>
+<p>At current costs, models and development alone need about ₹3.60 crore over 18 months. My budget includes ₹72 lakh for the pilot and operations, plus a 20% reserve of ₹86.4 lakh for delays and overruns.</p>
+<div class="actions"><a class="primary" href="#costs">See the budget</a><a href="#milestones">What I’ll test and when</a></div>
+<details><summary>Could I start with less?</summary>
+<p>My plan assumes full funding upfront and no sales revenue. At ₹24 lakh a month, the first six months would cost ₹1.44 crore, or ₹1.728 crore with the same 20% reserve. I’d check upfront commitments before splitting funding into stages.</p>
+</details>
+<details><summary>What about investment terms?</summary>
+<p>This is a target, not a funding commitment or an offer of securities. Ritova Tutor is the product name. I’d discuss the legal entity, ownership, liabilities, rights, approvals and financing terms privately.</p>
+<p>This brief sets no valuation, instrument, dilution, allocation or closing date. Capital is at risk. I’m not assuming a return or an exit.</p>
+</details>
+<h3>Let’s talk</h3>
+<p>Interested in funding the pilot? Reply to the person who shared this brief to arrange a 30-minute call with me. I’d also welcome introductions to adult study groups and independent evaluators.</p>
+<a href="#evidence">Sources, financial model and call agenda →</a>
+</section>
+<section id="costs" data-notes="I’ve kept the reserve separate. You can use the slider to see how long the money lasts if costs rise.">
+<div class="eyebrow">Use of funds · 18-month budget</div>
+<h2>₹24 lakh a month <em>before the reserve.</em></h2>
+<p><span class="tag">My estimate · 25 Dec 2026</span> I currently spend about ₹20 lakh a month on models and development. That’s an unaudited estimate, separate from the cost of serving each learner.</p>
+<p>I’ve added ₹2 lakh a month for pilot staff and an average of ₹2 lakh for everything else. Here’s the breakdown for all 18 months.</p>
+<div id="budget">
+<details data-lakh="360" data-recurring><summary>Models &amp; development <strong>₹360 lakh</strong></summary><p>₹20 lakh × 18 months. I’m assuming this covers engineering, tools and hosting, without discounts or free credits. I still need to confirm the split between staff and computing costs.</p></details>
+<details data-lakh="36" data-recurring><summary>Pilot staff <strong>₹36 lakh</strong></summary><p>Monthly: ₹1 lakh for a product lead, ₹60,000 for a subject reviewer and ₹40,000 for a designer. See the <a href="#team">hiring plan</a>.</p></details>
+<details data-lakh="3"><summary>Learner delivery &amp; support <strong>₹3 lakh</strong></summary><p>600 orders at ₹240 for delivery plus about ₹31 in fees each, and 3,000 samples at ₹10, would cost about ₹1.93 lakh. That leaves over ₹1 lakh for the study and other tests. I’d exclude usage already covered by development.</p></details>
+<details data-lakh="12"><summary>Independent evaluation <strong>₹12 lakh</strong></summary><p>₹6 lakh for study design and reporting, ₹4 lakh for independent marking and ₹2 lakh for analysis and review. I’d get fixed quotes before commissioning the study.</p></details>
+<details data-lakh="6"><summary>Recruitment &amp; fieldwork <strong>₹6 lakh</strong></summary><p>₹1.6 lakh for 160 participants at ₹1,000 each for their time, regardless of results. ₹2 lakh for venues and travel, ₹2.1 lakh for interviews, accessibility and recruitment, and ₹30,000 for outreach. Staff time and sample costs appear separately.</p></details>
+<details data-lakh="9"><summary>Privacy, legal &amp; operations <strong>₹9 lakh</strong></summary><p>₹3 lakh each for counsel and contracts, external privacy and security review, and accounts, insurance and administration.</p></details>
+<details data-lakh="6"><summary>Equipment &amp; materials <strong>₹6 lakh</strong></summary><p>₹3 lakh for three workstations and test devices, plus ₹3 lakh for original material, permissions and accessible formats. No rights are assumed.</p></details>
+</div>
+<p><strong>₹432 lakh planned + ₹86.4 lakh reserve = ₹518.4 lakh.</strong> I’d set aside 20% of planned spending for documented delays or overruns. That covers 3.6 extra months at ₹24 lakh a month.</p>
+<details><summary>How much depends on payroll?</summary>
+<p><strong>If all roles are already covered,</strong> I’d need ₹22 lakh a month, or ₹4.752 crore for 18 months including the reserve.</p>
+<p><strong>If both engineers cost extra,</strong> I’d need another ₹3 lakh a month. At ₹27 lakh a month, the total including the reserve rises to ₹5.832 crore.</p>
+<p>Before agreeing terms, I’d check invoices, usage credits, payroll and commitments for overlap. Each ₹1 lakh change in monthly spending changes the funding target by ₹21.6 lakh.</p>
+</details>
+<div class="stress">
+<label for="overrun">Monthly spending above plan <output id="increase" for="overrun">0%</output></label>
+<input id="overrun" type="range" min="0" max="50" step="5" value="0">
+<div class="metrics" aria-live="polite">
+<div><small>Monthly burn</small><strong id="burn"></strong></div>
+<div><small>Until cash runs out</small><strong id="runway"></strong></div>
+<div><small>At month 18</small><strong id="balance"></strong></div>
+</div>
+</div>
+<p class="meta">With no sales, a 20% overrun uses the full reserve in 18 months. At 30%, the money lasts 16.6 months, leaving a ₹43.2 lakh gap. I’d pause expansion, renegotiate costs and narrow the pilot before using the reserve.</p>
+<details><summary>How I’d manage cash</summary>
+<p>At planned spending, I’d have ₹374.4 lakh left after month 6, ₹230.4 lakh after month 12 and ₹86.4 lakh after month 18. I’d update a 13-week cash forecast each month, including commitments and taxes.</p>
+<p>I’d review financing in month 12 without assuming another round. With less than six months of cash left, I’d freeze new commitments and protect the funds needed to support participants and close the pilot.</p>
+</details>
+<a href="#milestones">See the milestones →</a>
+</section>
+<section id="milestones" data-notes="I’d need to see both a learning benefit and a way to reach paying customers before expanding.">
+<div class="eyebrow">Milestones · Targets from funding</div>
+<h2>How I’ll decide whether to continue.</h2>
+<p>Month 1 starts when funding is available. If I miss the exam season for the sales test, I’ll revise the budget before extending the pilot.</p>
+<ol class="steps">
+<li><strong>Months 1–3 · Check demand and costs</strong>I’ll review invoices and payroll, set weekly spending alerts, interview 30 adults and approach five study groups. I’ll record alternatives, spending and refusals. If fewer than 10 adults recently needed the same help twice, I’ll reconsider who to serve first.</li>
+<li><strong>Months 4–6 · Build one topic</strong>My target is for 16 of 20 adults to complete an original probability or statistics lesson unaided. Critical errors and privacy issues must be resolved before a larger study.</li>
+<li><strong>Months 7–12 · Compare results</strong>An independent study with 160 adults would compare Ritova Tutor with their usual preparation. I’ll report costs, withdrawals and results, even if disappointing. I won’t expand on inconclusive evidence.</li>
+<li><strong>Months 13–18 · Test paid demand</strong>If the study supports it, my targets are 300 orders, acquisition costs no higher than ₹300 per order, refunds no higher than 5% and a positive contribution per sale. I’ll check payments against invoices and stop the campaign if each sale loses money.</li>
+</ol>
+<details><summary>How will I know whether the tutor helps?</summary>
+<p>I’d ask an independent evaluator to publish the study plan and declare conflicts before recruitment. They’d randomly assign 80 adults to each group. A month later, assessors who don’t know each learner’s group would mark a new task. This tests learning, not exam pass rates.</p>
+<p>Allowing for 25% dropout, I’d aim for at least 60 follow-ups per group. I’d report participation, starting differences, uncertainty and how missing results might affect the findings. If about half succeed in each group, the difference has a rough 95% margin of error of ±18 percentage points.</p>
+<p>A lead of 10 percentage points would justify planning a larger study, not claiming success. I’d pause if there’s no improvement, too few follow-ups or signs of harm. Expansion depends on repeatable results and a reliable way to reach paying learners.</p>
+</details>
+<a href="#risks">Review major risks →</a>
+</section>
+<section id="risks" data-notes="I’d rather stop the pilot than overlook a quality or privacy problem.">
+<div class="eyebrow">Risks &amp; safeguards</div>
+<h2>What could go wrong?</h2>
+<p>My two biggest concerns are that free tools may be enough and that learners may still need help a month later.</p>
+<details><summary>Demand and competition</summary><p>I’d compare purchases by source, week and price, then repeat the test outside exam season. A rush before an exam doesn’t tell me whether demand will last.</p></details>
+<details><summary>Teaching quality and AI costs</summary><p>A subject reviewer would check lessons and investigate complaints. If material is wrong, I’d withdraw it, notify learners and offer a correction or refund. My choice of AI model depends on quality and measured cost per pass across suppliers.</p></details>
+<details><summary>Personal data and documents</summary><p>I’d start with consenting adults and original material. Learners could inspect and correct their records. I’d hold off on uploads until I’ve reviewed rights, provider access, deletion, export and incident response. A serious incident would mean pausing collection and seeking legal advice.</p></details>
+<details><summary>Legal obligations and advertising</summary><p>Before charging anyone, I’d check Indian data protection rules and effective dates with counsel, confirm content rights and tax treatment, and explain fees, cancellations and refunds. I won’t imply IIT affiliation or promise marks, rankings or jobs.</p></details>
+<details><summary>Staffing and funding</summary><p>I’d arrange a backup reviewer, document handovers and commit funds in stages. If money or time runs short, I’d meet existing commitments to learners before adding subjects.</p></details>
+<a href="#evidence">Regulatory sources and limits →</a>
+</section>
+<section id="team" data-notes="These are the roles I’ve budgeted for. The study would be independent of the product team.">
+<div class="eyebrow">Team &amp; governance · Hiring plan</div>
+<h2>Who I’d need for the pilot.</h2>
+<p><span class="tag">Proposed roles</span> I’ve budgeted for three full-time roles and two part-time specialists. These are estimated monthly costs, including employer expenses, not a list of current hires.</p>
+<dl class="ledger">
+<div><dt>Product lead · recruitment, cash &amp; partnerships</dt><dd>₹100,000</dd></div>
+<div><dt>Lead engineer · service quality, AI &amp; data</dt><dd>₹175,000</dd></div>
+<div><dt>Product engineer · web experience &amp; testing</dt><dd>₹125,000</dd></div>
+<div><dt>Subject reviewer · maths content</dt><dd>₹60,000</dd></div>
+<div><dt>Designer · usability &amp; accessibility</dt><dd>₹40,000</dd></div>
+</dl>
+<p>I’m assuming the development budget covers both engineers. Hiring them separately would add about ₹3 lakh a month. The other roles account for ₹2 lakh a month. <a href="#costs">See how payroll changes the budget.</a></p>
+<p class="detail">I’d start with the product lead, lead engineer and subject reviewer, then add the second engineer and designer as needed.</p>
+<details><summary>Hiring and investor updates</summary>
+<p>I’ve allowed ₹21 lakh and ₹15 lakh a year for the engineers, above benchmarks for two years’ experience. A senior hire may cost more, so I’d compare quotes first. The evaluator would report independently of the product team.</p>
+<p>Each month I’d share spending against budget, cash left, quality issues, study participation, orders, refunds and contribution by sales channel. Each quarter I’d explain whether I plan to continue and why.</p>
+</details>
+<details><summary>What I’d discuss privately</summary>
+<p>I’m happy to discuss my background, time commitment, references and potential conflicts. Before any investment, I’d also review incorporation, ownership, prior financing, liabilities, employment agreements, intellectual property rights and spending authority with you.</p>
+</details>
+<a href="#ask">Discuss the pilot with me →</a>
+</section>
+<section id="evidence" data-notes="I’ve linked the sources so you can check where the figures come from and which assumptions still need testing.">
+<div class="eyebrow">Evidence &amp; downloads · 25 December 2026</div>
+<h2>Where my numbers come from.</h2>
+<p>Download the three sales scenarios, budget and runway calculations. The file contains no personal details or visit history.</p>
+<div class="actions"><a class="primary" id="download" download="ritova-tutor-scenarios.csv">Download the model · CSV</a><button id="print">Print investor brief / Save PDF</button></div>
+<p class="meta">Sources checked 25 December 2026. Links open in a new tab. Published prices can change and aren’t supplier agreements.</p>
+<div class="references">
+<h3>Current running cost</h3>
+<p>As of 25 December 2026, I estimate my model and development costs at ₹20 lakh a month. This figure hasn’t been independently audited. The 18-month budget, reserve, pass prices, exchange rate and sales assumptions are for planning.</p>
+<h3>Market and syllabus</h3>
+<ul>
+<li><a href="https://gate2025.iitr.ac.in/cut-off-marks.html" target="_blank" rel="noopener noreferrer">IIT Roorkee · GATE 2025</a> and <a href="https://gate2026.iitg.ac.in/cut-off.html" target="_blank" rel="noopener noreferrer">IIT Guwahati · GATE 2026</a> — CS rows, registered versus appeared. Neither measures demand for tutoring.</li>
+<li><a href="https://gate2026.iitg.ac.in/doc/GATE2026_Syllabus/CS_2026_Syllabus.pdf" target="_blank" rel="noopener noreferrer">CS syllabus · 2026 PDF</a> — section 1, probability and statistics. <a href="https://gate2026.iitg.ac.in/application-fees.html" target="_blank" rel="noopener noreferrer">Application fees</a> — regular period, per paper.</li>
+</ul>
+<h3>Alternatives and price context</h3>
+<ul>
+<li><a href="https://gate.nptel.ac.in/" target="_blank" rel="noopener noreferrer">NPTEL GATE project</a> — preparation resources and mock exams. <a href="https://openai.com/index/chatgpt-study-mode/" target="_blank" rel="noopener noreferrer">OpenAI · 29 July 2025</a> — study mode launch and access.</li>
+<li><a href="https://www.madeeasy.in/ots/gate" target="_blank" rel="noopener noreferrer">MADE EASY · GATE 2027</a> — CS online test series, 48 tests. Promotional pricing shown through 5 January 2027. Not the same product as a tutoring pass.</li>
+</ul>
+<h3>Salary, AI and payment benchmarks</h3>
+<ul>
+<li>Cutshort India · <a href="https://cutshort.io/salary/frontend-developer" target="_blank" rel="noopener noreferrer">frontend</a> and <a href="https://cutshort.io/salary/backend-developer" target="_blank" rel="noopener noreferrer">backend</a> — displayed averages ₹10.1 lakh and ₹13 lakh a year at two years’ experience. Platform sample, not a senior hiring quote.</li>
+<li><a href="https://www.anthropic.com/news/claude-haiku-4-5" target="_blank" rel="noopener noreferrer">Anthropic · Haiku 4.5 launch</a> — October 2025 text pricing benchmark. <a href="https://razorpay.com/pricing.md" target="_blank" rel="noopener noreferrer">Razorpay India · December 2026</a> — standard domestic payment fee and GST on the fee, not tax advice for the pass.</li>
+</ul>
+<h3>Before a pilot</h3>
+<ul>
+<li><a href="https://egazette.gov.in/WriteReadData/2025/267650.pdf" target="_blank" rel="noopener noreferrer">India’s data protection rules · 2025 PDF</a> and <a href="https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/The_Guidelines_for_Prevention_of_Misleading_Advertisement_in_Coaching_Sector,_2024_whatsnews.pdf" target="_blank" rel="noopener noreferrer">CCPA coaching advertising guidelines · 2024 PDF</a> — I’d confirm which obligations apply with legal counsel.</li>
+</ul>
+</div>
+<details><summary>What I’d cover in a 30-minute call</summary>
+<p>I suggest 10 minutes for the demo, 10 for the numbers and 10 for your questions. <a href="#ask">Arrange a call with me.</a></p>
+<p>I can explain which costs still need quotes or supporting records. I’d share the independent study plan before recruitment, then anonymised results and sales checked against payments after the pilot.</p>
+</details>
+</section>
+<section id="end" data-notes="What would you like to know before deciding whether to support the pilot?"><div class="eyebrow">Your visit</div><h2>Thanks for taking a look.</h2><p id="summary"></p><div class="actions"><a class="primary" href="#ask">Discuss the pilot</a><a href="#evidence">Sources &amp; model</a><a href="#brief">Back to the brief ↑</a></div></section>
+</main>
+<footer id="limits" data-notes="This demo can show the idea. It can’t tell me what you’ll remember next month.">
+<p>Ritova Tutor · 25 December 2026</p>
+<p>This page has no analytics or sign-up. Answers, lesson completions, depth and slide position stay in this tab’s session when storage is available. A host may keep access logs. External sites have their own privacy policies.</p>
+<details><summary>Sources and limits</summary>
+<p>My estimates are unaudited. Targets describe what I’m aiming for. Hypotheses are assumptions I’ll test. Derived figures are calculations. The budget shows planned spending. <a href="#evidence">Sources and assumptions</a></p>
+<p>Lesson numbers are illustrative assumptions and arithmetic, not investment advice or results. The rule of 72 is an approximation.</p>
+</details>
+<div class="actions"><a href="THIRD_PARTY_NOTICES.md">Third-party notices</a><a href="media/PROVENANCE.md">Narration credits</a><button id="clear">Clear my answers</button></div></footer>
+<aside id="deckbar" hidden><div id="notes" hidden></div><button id="prev">← Previous</button><button id="speaker">Notes (P)</button><button id="next">Next →</button></aside>
+</body></html>

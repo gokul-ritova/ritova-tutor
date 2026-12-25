@@ -1,0 +1,182 @@
+[
+  {
+    "screen": "film",
+    "id": "film-1",
+    "text": "You close the last lesson, and there it is, a small tick beside the word completed."
+  },
+  {
+    "screen": "film",
+    "id": "film-2",
+    "text": "You remember the example, the voice, even the colour of the pen."
+  },
+  {
+    "screen": "film",
+    "id": "film-3",
+    "text": "But could you still do it next month?"
+  },
+  {
+    "screen": "film",
+    "id": "film-4",
+    "text": "Imagine a morning when someone puts a different problem in front of you."
+  },
+  {
+    "screen": "film",
+    "id": "film-5",
+    "text": "The numbers have changed, the page is blank, and this time nobody is talking you through it."
+  },
+  {
+    "screen": "film",
+    "id": "film-6",
+    "text": "You pick up a pencil and write down where you would start."
+  },
+  {
+    "screen": "film",
+    "id": "film-7",
+    "text": "Then you work it out for yourself, and hand the page back."
+  },
+  {
+    "screen": "film",
+    "id": "film-8",
+    "text": "That is what I want Ritova Tutor to help you do."
+  },
+  {
+    "screen": "film",
+    "id": "film-9",
+    "text": "Bring a topic you care about, or a document you need to understand."
+  },
+  {
+    "screen": "film",
+    "id": "film-10",
+    "text": "I want the tutor to help you understand it and check that you can still use it later."
+  },
+  {
+    "screen": "film",
+    "id": "film-11",
+    "text": "When you are done, you can close the page and get on with your day."
+  },
+  {
+    "screen": "film",
+    "id": "film-12",
+    "text": "I have finished the research and design."
+  },
+  {
+    "screen": "film",
+    "id": "film-13",
+    "text": "I have not built the tutor or tested it with learners yet."
+  },
+  {
+    "screen": "film",
+    "id": "film-14",
+    "text": "I am seeking funding to build it and find out what learners can still do a month later."
+  },
+  {
+    "screen": "film",
+    "id": "film-15",
+    "text": "If you would like to support the pilot, I would love to hear from you."
+  },
+  {
+    "screen": "heat",
+    "id": "heat-1",
+    "text": "Imagine packing for a day at twenty degrees Celsius."
+  },
+  {
+    "screen": "heat",
+    "id": "heat-2",
+    "text": "To picture that in Fahrenheit, double twenty to get forty."
+  },
+  {
+    "screen": "heat",
+    "id": "heat-3",
+    "text": "Take away a tenth of forty, which is four, leaving thirty six."
+  },
+  {
+    "screen": "heat",
+    "id": "heat-4",
+    "text": "Add thirty two and you have sixty eight degrees Fahrenheit."
+  },
+  {
+    "screen": "heat",
+    "id": "heat-5",
+    "text": "Now try ten degrees Celsius, on a cooler morning."
+  },
+  {
+    "screen": "heat",
+    "id": "heat-6",
+    "text": "Double ten to get twenty, then take away two to leave eighteen."
+  },
+  {
+    "screen": "heat",
+    "id": "heat-7",
+    "text": "You can finish the sum, and then try a warmer day on your own."
+  },
+  {
+    "screen": "mass",
+    "id": "mass-1",
+    "text": "Imagine taking this backpack from the Earth to the Moon, without taking anything out."
+  },
+  {
+    "screen": "mass",
+    "id": "mass-2",
+    "text": "The label tells you its mass, or how much matter you are carrying."
+  },
+  {
+    "screen": "mass",
+    "id": "mass-3",
+    "text": "Watch the spring above it, which stretches as gravity pulls the bag down."
+  },
+  {
+    "screen": "mass",
+    "id": "mass-4",
+    "text": "On the Moon the pull is only about a sixth as strong as on Earth."
+  },
+  {
+    "screen": "mass",
+    "id": "mass-5",
+    "text": "The bag weighs less, so the spring stretches less."
+  },
+  {
+    "screen": "mass",
+    "id": "mass-6",
+    "text": "Nothing has come out of the bag, so the mass on the label stays the same."
+  },
+  {
+    "screen": "mass",
+    "id": "mass-7",
+    "text": "Which things would change if you took a suitcase instead?"
+  },
+  {
+    "screen": "moon",
+    "id": "moon-1",
+    "text": "Look down from above the Earth, with sunlight coming from the right."
+  },
+  {
+    "screen": "moon",
+    "id": "moon-2",
+    "text": "The Sun lights half the Moon, but how much of that half can we see from Earth?"
+  },
+  {
+    "screen": "moon",
+    "id": "moon-3",
+    "text": "Move the Moon along the circle to the top."
+  },
+  {
+    "screen": "moon",
+    "id": "moon-4",
+    "text": "From here we see half a bright disc, a quarter moon."
+  },
+  {
+    "screen": "moon",
+    "id": "moon-5",
+    "text": "Now carry the Moon round to the far left, across the Earth from the Sun."
+  },
+  {
+    "screen": "moon",
+    "id": "moon-6",
+    "text": "We look straight at the bright side, and see a full moon."
+  },
+  {
+    "screen": "moon",
+    "id": "moon-7",
+    "text": "Before you look again, picture the view from Earth at the marked spot."
+  }
+]
