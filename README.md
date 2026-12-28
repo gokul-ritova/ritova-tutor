@@ -10,7 +10,7 @@ tutor planned for an 18-month pilot in India.
 | Path | Purpose |
 | --- | --- |
 | `docs/` | The static site published with GitHub Pages |
-| `docs/media/` | Narration audio, captions and transcripts |
+| `docs/media/` | Film and lesson script text |
 | `docs/THIRD_PARTY_NOTICES.md` | Third-party attributions |
 
 The site is plain HTML, CSS and JavaScript modules with no build step, external

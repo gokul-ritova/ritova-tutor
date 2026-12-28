@@ -1,4 +1,3 @@
-import {pause} from './player.js';
 const $ = id => document.getElementById(id);
 
 export function numberTask(id, prompt, accept, messages, state = {tries:[]}, done = () => {}) {
@@ -62,29 +61,24 @@ function orbit(finish) {
     $('lit').setAttribute('d','M394 64 A58 58 0 0 ' + side + ' 394 180 A' +
       Math.abs(58*c) + ' 58 0 0 ' + (c < 0 ? side : 1-side) + ' 394 64Z');
     $('phase').textContent = guessing ? 'The Moon is marked below Earth.' :
-      degrees === 180 ? 'Full moon. We see the whole bright face.' :
-      degrees % 180 === 90 ? 'Quarter moon. Half the disc looks bright.' :
-      degrees % 360 === 0 ? 'New moon. The bright side faces away.' :
-      c > 0 ? 'A bright crescent.' : 'More than half looks bright.';
+      degrees === 180 ? 'Full moon. Across from the Sun, we see the whole lit half.' :
+      degrees % 180 === 90 ? 'Quarter moon. We see half of the lit half, so half the disc looks bright.' :
+      degrees % 360 === 0 ? 'New moon. The lit half faces the Sun, away from us.' :
+      c > 0 ? 'Crescent. We see only a sliver of the lit half.' : 'Gibbous. We see most of the lit half.';
     $('lit').toggleAttribute('hidden',guessing);
     $('cover').toggleAttribute('hidden',!guessing);
   }
-  function move() {
-    draw(+angle.value);
-    svg.dispatchEvent(new CustomEvent('discover',{detail:+angle.value}));
-  }
-  angle.oninput = move;
+  angle.oninput = () => draw(+angle.value);
   function drag(e) {
     if (guessing) return;
     const p = new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());
-    angle.value = Math.round(((Math.atan2(122-p.y,p.x-137)*180/Math.PI + 360)%360)/5)*5;
-    move();
+    angle.value = Math.round(((Math.atan2(122-p.y,p.x-137)*180/Math.PI + 360)%360)/45)*45;
+    draw(+angle.value);
   }
   svg.onpointerdown = e => { svg.setPointerCapture(e.pointerId); drag(e); };
   svg.onpointermove = e => { if (svg.hasPointerCapture(e.pointerId)) drag(e); };
   draw(0);
   $('predict').onclick = () => {
-    pause();
     angle.disabled = guessing = true;
     angle.value = 270;
     draw(270);
@@ -107,23 +101,17 @@ export function initLessons(record) {
   }
   $('more').onclick = expand;
   buttons.forEach(b => b.onclick = () => {
-    pause();
     buttons.forEach(other => {
       $(other.dataset.open).hidden = other !== b;
       other.setAttribute('aria-pressed',other === b);
     });
-    $('finished').replaceChildren();
+    $('finished').textContent = '';
     $('lessonPick').scrollIntoView();
   });
+  // The lesson ends with its result: no prompt to start another.
   function finish(id) {
     record(id);
-    expand();
-    $('finished').textContent = 'Lesson finished. ';
-    for (const b of buttons.filter(b => b.dataset.open !== id)) {
-      const option = b.cloneNode(true);
-      option.onclick = () => { b.click(); b.focus(); };
-      $('finished').append(option,' ');
-    }
+    $('finished').textContent = 'End of this lesson. A short demo can’t check whether it lasts.';
   }
   numberTask('last','10 °C: 18 + 32 = ? (°F)', n => n === 50, [
     'Yes, 50 °F.', 'Not yet. Add 30 to 18, then add 2.', '18 + 32 = 50 °F.'

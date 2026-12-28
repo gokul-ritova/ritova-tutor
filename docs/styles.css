@@ -5,7 +5,6 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",sys
 [hidden],body:not([data-level="2"]) .full,[data-level="0"] .detail{display:none!important}
 a,button,summary{color:var(--green);cursor:pointer;min-height:32px;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;text-underline-offset:5px}
 button,input,select,.primary{font:inherit;font-weight:500;border:1px solid #c8cec4;padding:10px 18px;border-radius:10px;background:#fffefa;color:var(--ink);max-width:100%}
-button,.primary{transition:background .15s,border-color .15s}
 button:hover,button[aria-pressed=true],summary:hover{border-color:var(--green);background:var(--pale)}
 :focus-visible,#worked:focus{outline:3px solid var(--green);outline-offset:5px}
 button:disabled{cursor:default;opacity:.65}
@@ -120,12 +119,11 @@ article,[data-player]{width:min(100%,650px)}
 #mass text,#orbit text{font-size:20px}
 #orbit{touch-action:none;cursor:grab}
 #orbit #cover{fill:white}
-#satellite,.pad text{transition:opacity .14s,transform .14s}
 .pad text{font-size:32px}
-[data-player] details{margin-top:20px}
-[data-player] .row{font-size:15px}
-[data-player] input[type=range]{width:100%;min-height:28px;padding:0}
-.caption{margin:14px 0;min-height:3.3em}
+[data-player] figure{margin:0 0 24px}
+[data-player] figcaption{color:var(--muted);font-size:15px;margin-top:8px}
+.story{margin:12px 0 0;padding-left:1.6em}
+#moon input[type=range]{width:100%;min-height:28px;padding:0}
 footer{min-height:40vh}
 #deckbar{position:fixed;inset:auto 0 0;text-align:center;padding:8px;background:white;border-top:1px solid var(--line);z-index:4}
 #notes{padding:10px}

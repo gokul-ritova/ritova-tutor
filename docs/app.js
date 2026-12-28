@@ -1,5 +1,5 @@
 import {initLessons, numberTask} from './lessons.js';
-import {initMedia, pause} from './player.js';
+import {initMedia} from './player.js';
 import {initModel} from './model.js';
 const $ = id => document.getElementById(id);
 const slides = Array.from(document.querySelectorAll('[data-notes]'));
@@ -27,7 +27,7 @@ function depth(level, explanation) {
     b.setAttribute('aria-pressed', Number(b.dataset.depth) === level));
   document.querySelectorAll('[data-open]').forEach((b,i) => b.hidden = i > 0 && level === 0);
   $('more').hidden = level !== 0;
-  document.querySelectorAll('main details:not([data-player] details)').forEach(d => d.open = level === 2);
+  document.querySelectorAll('main details').forEach(d => d.open = level === 2);
 }
 function current() {
   if (deck) return position;
@@ -38,7 +38,6 @@ function go(target, historyMode = 'replaceState') {
   if (!slides.includes(slide)) return;
   if (target !== 'depth') back = null;
   guide.open = false;
-  pause();
   position = slides.indexOf(slide);
   if (historyMode && location.hash !== '#' + target) {
     history[historyMode](null, '', '#' + target);
@@ -130,7 +129,7 @@ function summary() {
   if (visit.city?.done) lines.push(visit.city.right ? 'You worked out the city’s growth rate.' : 'You saw how to find the city’s growth rate.');
   if (visit.prices?.done) lines.push(visit.prices.right ? 'You found the doubling time for prices.' : 'You revisited the rule with prices.');
   const finished = (visit.finished ?? []).map(id => $(id).querySelector('h3').textContent);
-  lines.push(finished.length ? 'Lessons you finished: ' + finished.join('; ') + '.' : openedLesson ? 'You opened a lesson. You can return to it whenever you like.' : 'You skipped the lesson. It’s still here if you’d like it.');
+  lines.push(finished.length ? 'Lessons you finished: ' + finished.join('; ') + '.' : openedLesson ? 'You opened a lesson.' : 'You didn’t try a lesson.');
   $('summary').textContent = lines.join(' ');
 }
 function answer() {
