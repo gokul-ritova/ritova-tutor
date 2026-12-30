@@ -1,0 +1,47 @@
+<!doctype html>
+<!-- AI-assisted: Codex. Ritova Tutor preview. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'unsafe-inline'; img-src blob:; media-src blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Sign in | Ritova Tutor</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;min-height:100svh;display:grid;place-items:center;background:#f6faf7;color:#142f44;font:17px/1.5 "Segoe UI",system-ui,sans-serif}
+main {width:min(92%,440px);padding:clamp(22px,5vw,40px);background:white;border-radius:26px;border:1px solid #d6e1dd;box-shadow:0 8px 0 #e5efe9}
+.brand {font-weight:750;letter-spacing:-.04em;font-size:1.4rem;display:flex;align-items:center;gap:.3em}
+span,a {color:#007368}
+h1 {font-size:2.1rem;letter-spacing:-.05em;margin:1.5rem 0 0}
+p {color:#41596a;margin:.3rem 0 1.3rem}
+label {display:block;font-weight:600}
+input,button {display:block;width:100%;font:inherit;min-height:48px;padding:.6rem .85rem;border:1px solid #8daaa1;border-radius:12px;margin:.3rem 0 1rem}
+button {margin-top:1.6rem;background:#007368;color:white;font-weight:650;cursor:pointer;border:0}
+button:disabled {opacity:.65}
+:focus-visible {outline:3px solid #a44800;outline-offset:3px}
+#status {color:#873506;font-size:.92rem}
+a {font-size:.95rem}
+</style>
+<script type="module" src="login.js"></script>
+</head>
+<body>
+<main>
+<div class="brand"><svg aria-hidden="true" width="36" height="38" viewBox="0 0 40 42">
+<path fill="#047970" d="M2 11q10 0 16 7v21Q11 33 2 33Zm36 0q-9 0-16 7v21q7-6 16-6Z"/>
+<path fill="#f39347" d="M20 0c1 6 3 8 9 9-6 1-8 3-9 9-1-6-3-8-9-9 6-1 8-3 9-9"/>
+</svg>Ritova <span>Tutor</span></div>
+<h1>Sign in to AI Tutor</h1>
+<p>Use the details from your invitation.</p>
+<form method="post">
+<label>Username<input name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+<label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+<button disabled>Sign in →</button>
+<p id="status" role="status"></p>
+<noscript>Turn on JavaScript to open this course.</noscript>
+</form>
+<a href="../">Back to Ritova Tutor</a>
+</main>
+</body>
+</html>
