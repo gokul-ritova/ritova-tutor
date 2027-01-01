@@ -33,7 +33,8 @@ async function start(data) {
     const values = path === "ui/cards.mjs" ? "const resources="+JSON.stringify(urls)+";\n" : "";
     main = main.replace('"../'+path+'"',JSON.stringify(moduleURL(values+source)));
   }
-  const content = JSON.stringify({course:data.course,bank:data.bank});
+  const code = new Set(["main","modules","assets","body","css"]);
+  const content = JSON.stringify(Object.fromEntries(Object.entries(data).filter(([name]) => !code.has(name))));
   await import(moduleURL("const content="+content+";\n"+main));
 }
 
